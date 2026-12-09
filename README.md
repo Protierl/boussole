@@ -1,28 +1,28 @@
 # 🧭 BOUSSOLE — bot 24h/24
 
-**SIMULATION · cours réels · capital fictif** — mis à jour le 09/12/2026 à 01:47 (Paris) · sources : directes
+**SIMULATION · cours réels · capital fictif** — mis à jour le 09/12/2026 à 13:51 (Paris) · sources : directes
 
-## 🔴 8 754,97 €
+## 🔴 8 745,70 €
 
-**-1 245,03 € (-12,5 %)** · jour +0,7 % depuis le 12/07/2026
+**-1 254,30 € (-12,5 %)** · jour +0,6 % depuis le 12/07/2026
 
 ![Courbe de performance](courbe.png)
 
 | Indicateur | Valeur | Indicateur | Valeur |
 |---|---|---|---|
-| Perf. annualisée | -27,7 % | Volatilité ann. | 10,8 % |
-| Drawdown max | -13,5 % | Sharpe | -2,03 |
+| Perf. annualisée | -27,8 % | Volatilité ann. | 10,8 % |
+| Drawdown max | -13,5 % | Sharpe | -2,04 |
 | Exposition | 72 % | Liquidités | 2 454,80 € |
 | Trades clôturés | 140 (34 % gagnants) | Frais cumulés | 461,95 € |
-| EUR/USD | 1,0862 | P&L réalisé | -1 454,68 € |
+| EUR/USD | 1,0878 | P&L réalisé | -1 454,68 € |
 
 ## Positions
 
 | Actif | Qté | Cours | Valeur | P&L | Poids |
 |---|---|---|---|---|---|
-| **AAPL** Apple | 7,558 | 354,05 $ | 2 463,46 € | +8,2 % | 28 % |
-| **AMZN** Amazon | 8,796 | 259,43 $ | 2 100,86 € | -0,1 % | 24 % |
-| **META** Meta | 2,854 | 660,62 $ | 1 735,85 € | +1,5 % | 20 % |
+| **AAPL** Apple | 7,558 | 354,05 $ | 2 459,84 € | +8,0 % | 28 % |
+| **AMZN** Amazon | 8,796 | 259,43 $ | 2 097,77 € | -0,2 % | 24 % |
+| **META** Meta | 2,854 | 660,62 $ | 1 733,29 € | +1,4 % | 20 % |
 
 ## Signaux (classement momentum)
 
@@ -56,12 +56,12 @@
 
 ## Journal
 
+- `09/12 13:50` — Portefeuille déjà aligné — aucun ordre
 - `09/12 01:47` — 2 ordres exécutés
 - `08/12 14:18` — Portefeuille déjà aligné — aucun ordre
 - `08/12 03:07` — 1 ordre exécuté
 - `07/12 12:39` — Portefeuille déjà aligné — aucun ordre
 - `07/12 02:54` — Portefeuille déjà aligné — aucun ordre
-- `06/12 20:18` — Portefeuille déjà aligné — aucun ordre
 
 ---
 _Stratégie : momentum 3 & 6 mois, filtre MM100, Top 5 pondéré inverse-volatilité (max 25 %/ligne), bande 4 %, frais 0,10 %/ordre (min 1 €), arbitrage au plus toutes les 6 h. Passage horaire via GitHub Actions._
