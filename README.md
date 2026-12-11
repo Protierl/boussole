@@ -1,40 +1,40 @@
 # 🧭 BOUSSOLE — bot 24h/24
 
-**SIMULATION · cours réels · capital fictif** — mis à jour le 10/12/2026 à 20:47 (Paris) · sources : directes
+**SIMULATION · cours réels · capital fictif** — mis à jour le 11/12/2026 à 11:18 (Paris) · sources : directes
 
-## 🔴 8 620,66 €
+## 🔴 8 582,83 €
 
-**-1 379,34 € (-13,8 %)** · jour -1,4 % depuis le 12/07/2026
+**-1 417,17 € (-14,2 %)** · jour -0,4 % depuis le 12/07/2026
 
 ![Courbe de performance](courbe.png)
 
 | Indicateur | Valeur | Indicateur | Valeur |
 |---|---|---|---|
-| Perf. annualisée | -30,1 % | Volatilité ann. | 10,9 % |
-| Drawdown max | -14,0 % | Sharpe | -2,23 |
+| Perf. annualisée | -30,7 % | Volatilité ann. | 10,8 % |
+| Drawdown max | -14,4 % | Sharpe | -2,29 |
 | Exposition | 53 % | Liquidités | 4 056,09 € |
 | Trades clôturés | 141 (33 % gagnants) | Frais cumulés | 464,99 € |
-| EUR/USD | 1,0765 | P&L réalisé | -1 516,46 € |
+| EUR/USD | 1,0841 | P&L réalisé | -1 516,46 € |
 
 ## Positions
 
 | Actif | Qté | Cours | Valeur | P&L | Poids |
 |---|---|---|---|---|---|
-| **AAPL** Apple | 7,558 | 343,08 $ | 2 408,64 € | +5,8 % | 28 % |
-| **META** Meta | 3,584 | 647,62 $ | 2 155,93 € | +0,3 % | 25 % |
+| **AAPL** Apple | 7,558 | 341,43 $ | 2 380,25 € | +4,5 % | 28 % |
+| **META** Meta | 3,584 | 649,34 $ | 2 146,48 € | -0,2 % | 25 % |
 
 ## Signaux (classement momentum)
 
 | # | Actif | Momentum | Tendance | Cible |
 |---|---|---|---|---|
-| 1 | **AAPL** Apple | +9,7 % | ▲ | 25 % |
-| 2 | **META** Meta | +6,9 % | ▲ | 25 % |
-| 3 | **MSFT** Microsoft | +1,5 % | ▽ | — |
-| 4 | **AMZN** Amazon | +0,5 % | ▽ | — |
-| 5 | **TLT** Obligations US 20 ans | -2,3 % | ▲ | — |
-| 6 | **USO** Pétrole WTI | -2,8 % | ▽ | — |
-| 7 | **DBC** Panier mat. prem. | -4,8 % | ▽ | — |
-| 8 | **SPY** S&P 500 | -5,9 % | ▽ | — |
+| 1 | **AAPL** Apple | +9,9 % | ▲ | 25 % |
+| 2 | **META** Meta | +6,0 % | ▲ | 25 % |
+| 3 | **AMZN** Amazon | +1,7 % | ▽ | — |
+| 4 | **MSFT** Microsoft | +0,2 % | ▽ | — |
+| 5 | **TLT** Obligations US 20 ans | -2,1 % | ▲ | — |
+| 6 | **USO** Pétrole WTI | -2,1 % | ▽ | — |
+| 7 | **DBC** Panier mat. prem. | -4,5 % | ▽ | — |
+| 8 | **SPY** S&P 500 | -6,3 % | ▽ | — |
 
 ## Derniers ordres
 
@@ -55,12 +55,12 @@
 
 ## Journal
 
+- `11/12 11:18` — Portefeuille déjà aligné — aucun ordre
 - `10/12 20:47` — 2 ordres exécutés
 - `10/12 05:13` — Portefeuille déjà aligné — aucun ordre
 - `09/12 13:50` — Portefeuille déjà aligné — aucun ordre
 - `09/12 01:47` — 2 ordres exécutés
 - `08/12 14:18` — Portefeuille déjà aligné — aucun ordre
-- `08/12 03:07` — 1 ordre exécuté
 
 ---
 _Stratégie : momentum 3 & 6 mois, filtre MM100, Top 5 pondéré inverse-volatilité (max 25 %/ligne), bande 4 %, frais 0,10 %/ordre (min 1 €), arbitrage au plus toutes les 6 h. Passage horaire via GitHub Actions._
