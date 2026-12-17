@@ -1,26 +1,26 @@
 # 🧭 BOUSSOLE — bot 24h/24
 
-**SIMULATION · cours réels · capital fictif** — mis à jour le 17/12/2026 à 06:58 (Paris) · sources : directes
+**SIMULATION · cours réels · capital fictif** — mis à jour le 17/12/2026 à 14:14 (Paris) · sources : directes
 
-## 🔴 8 669,45 €
+## 🔴 8 662,24 €
 
-**-1 330,55 € (-13,3 %)** · jour +0,4 % depuis le 12/07/2026
+**-1 337,76 € (-13,4 %)** · jour +0,3 % depuis le 12/07/2026
 
 ![Courbe de performance](courbe.png)
 
 | Indicateur | Valeur | Indicateur | Valeur |
 |---|---|---|---|
-| Perf. annualisée | -28,1 % | Volatilité ann. | 10,9 % |
-| Drawdown max | -14,4 % | Sharpe | -2,03 |
+| Perf. annualisée | -28,2 % | Volatilité ann. | 10,9 % |
+| Drawdown max | -14,4 % | Sharpe | -2,04 |
 | Exposition | 26 % | Liquidités | 6 394,96 € |
 | Trades clôturés | 142 (34 % gagnants) | Frais cumulés | 467,33 € |
-| EUR/USD | 1,0681 | P&L réalisé | -1 455,18 € |
+| EUR/USD | 1,0715 | P&L réalisé | -1 455,18 € |
 
 ## Positions
 
 | Actif | Qté | Cours | Valeur | P&L | Poids |
 |---|---|---|---|---|---|
-| **META** Meta | 3,584 | 677,91 $ | 2 274,49 € | +5,8 % | 26 % |
+| **META** Meta | 3,584 | 677,91 $ | 2 267,27 € | +5,5 % | 26 % |
 
 ## Signaux (classement momentum)
 
@@ -54,12 +54,12 @@
 
 ## Journal
 
+- `17/12 14:14` — Portefeuille déjà aligné — aucun ordre
 - `17/12 01:10` — Portefeuille déjà aligné — aucun ordre
 - `16/12 18:59` — Portefeuille déjà aligné — aucun ordre
 - `16/12 07:36` — Portefeuille déjà aligné — aucun ordre
 - `15/12 13:43` — 1 ordre exécuté
 - `14/12 16:43` — Portefeuille déjà aligné — aucun ordre
-- `14/12 01:59` — Portefeuille déjà aligné — aucun ordre
 
 ---
 _Stratégie : momentum 3 & 6 mois, filtre MM100, Top 5 pondéré inverse-volatilité (max 25 %/ligne), bande 4 %, frais 0,10 %/ordre (min 1 €), arbitrage au plus toutes les 6 h. Passage horaire via GitHub Actions._
