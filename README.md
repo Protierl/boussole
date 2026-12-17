@@ -1,26 +1,26 @@
 # 🧭 BOUSSOLE — bot 24h/24
 
-**SIMULATION · cours réels · capital fictif** — mis à jour le 17/12/2026 à 01:11 (Paris) · sources : directes
+**SIMULATION · cours réels · capital fictif** — mis à jour le 17/12/2026 à 06:58 (Paris) · sources : directes
 
-## 🔴 8 670,31 €
+## 🔴 8 669,45 €
 
-**-1 329,69 € (-13,3 %)** · jour +0,4 % depuis le 12/07/2026
+**-1 330,55 € (-13,3 %)** · jour +0,4 % depuis le 12/07/2026
 
 ![Courbe de performance](courbe.png)
 
 | Indicateur | Valeur | Indicateur | Valeur |
 |---|---|---|---|
-| Perf. annualisée | -28,2 % | Volatilité ann. | 10,9 % |
+| Perf. annualisée | -28,1 % | Volatilité ann. | 10,9 % |
 | Drawdown max | -14,4 % | Sharpe | -2,03 |
 | Exposition | 26 % | Liquidités | 6 394,96 € |
 | Trades clôturés | 142 (34 % gagnants) | Frais cumulés | 467,33 € |
-| EUR/USD | 1,0677 | P&L réalisé | -1 455,18 € |
+| EUR/USD | 1,0681 | P&L réalisé | -1 455,18 € |
 
 ## Positions
 
 | Actif | Qté | Cours | Valeur | P&L | Poids |
 |---|---|---|---|---|---|
-| **META** Meta | 3,584 | 677,91 $ | 2 275,34 € | +5,8 % | 26 % |
+| **META** Meta | 3,584 | 677,91 $ | 2 274,49 € | +5,8 % | 26 % |
 
 ## Signaux (classement momentum)
 
