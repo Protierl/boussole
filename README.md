@@ -1,40 +1,40 @@
 # 🧭 BOUSSOLE — bot 24h/24
 
-**SIMULATION · cours réels · capital fictif** — mis à jour le 17/12/2026 à 23:50 (Paris) · sources : directes
+**SIMULATION · cours réels · capital fictif** — mis à jour le 18/12/2026 à 03:23 (Paris) · sources : directes
 
-## 🔴 8 742,91 €
+## 🔴 8 739,95 €
 
-**-1 257,09 € (-12,6 %)** · jour +1,2 % depuis le 12/07/2026
+**-1 260,05 € (-12,6 %)** · jour -0,0 % depuis le 12/07/2026
 
 ![Courbe de performance](courbe.png)
 
 | Indicateur | Valeur | Indicateur | Valeur |
 |---|---|---|---|
-| Perf. annualisée | -26,6 % | Volatilité ann. | 11,1 % |
+| Perf. annualisée | -26,7 % | Volatilité ann. | 11,0 % |
 | Drawdown max | -14,4 % | Sharpe | -1,89 |
 | Exposition | 52 % | Liquidités | 4 206,50 € |
 | Trades clôturés | 142 (34 % gagnants) | Frais cumulés | 469,52 € |
-| EUR/USD | 1,0732 | P&L réalisé | -1 455,18 € |
+| EUR/USD | 1,0739 | P&L réalisé | -1 455,18 € |
 
 ## Positions
 
 | Actif | Qté | Cours | Valeur | P&L | Poids |
 |---|---|---|---|---|---|
-| **META** Meta | 3,584 | 703,80 $ | 2 350,14 € | +9,3 % | 27 % |
-| **AMZN** Amazon | 9,044 | 259,43 $ | 2 186,27 € | -0,1 % | 25 % |
+| **META** Meta | 3,584 | 703,80 $ | 2 348,60 € | +9,2 % | 27 % |
+| **AMZN** Amazon | 9,044 | 259,43 $ | 2 184,85 € | -0,2 % | 25 % |
 
 ## Signaux (classement momentum)
 
 | # | Actif | Momentum | Tendance | Cible |
 |---|---|---|---|---|
 | 1 | **META** Meta | +13,8 % | ▲ | 25 % |
-| 2 | **AMZN** Amazon | +4,2 % | ▲ | 25 % |
-| 3 | **AAPL** Apple | +4,1 % | ▽ | — |
-| 4 | **USO** Pétrole WTI | +3,4 % | ▽ | — |
-| 5 | **MSFT** Microsoft | +2,4 % | ▽ | — |
-| 6 | **DBC** Panier mat. prem. | -2,9 % | ▽ | — |
-| 7 | **TLT** Obligations US 20 ans | -4,0 % | ▽ | — |
-| 8 | **SPY** S&P 500 | -4,6 % | ▽ | — |
+| 2 | **USO** Pétrole WTI | +6,3 % | ▽ | — |
+| 3 | **AMZN** Amazon | +5,9 % | ▲ | 25 % |
+| 4 | **AAPL** Apple | +3,8 % | ▽ | — |
+| 5 | **MSFT** Microsoft | +3,6 % | ▽ | — |
+| 6 | **DBC** Panier mat. prem. | -2,0 % | ▽ | — |
+| 7 | **TLT** Obligations US 20 ans | -3,9 % | ▽ | — |
+| 8 | **SPY** S&P 500 | -5,2 % | ▽ | — |
 
 ## Derniers ordres
 
