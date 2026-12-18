@@ -1,33 +1,33 @@
 # 🧭 BOUSSOLE — bot 24h/24
 
-**SIMULATION · cours réels · capital fictif** — mis à jour le 18/12/2026 à 03:23 (Paris) · sources : directes
+**SIMULATION · cours réels · capital fictif** — mis à jour le 18/12/2026 à 10:42 (Paris) · sources : directes
 
-## 🔴 8 739,95 €
+## 🔴 8 745,87 €
 
-**-1 260,05 € (-12,6 %)** · jour -0,0 % depuis le 12/07/2026
+**-1 254,13 € (-12,5 %)** · jour +0,0 % depuis le 12/07/2026
 
 ![Courbe de performance](courbe.png)
 
 | Indicateur | Valeur | Indicateur | Valeur |
 |---|---|---|---|
-| Perf. annualisée | -26,7 % | Volatilité ann. | 11,0 % |
-| Drawdown max | -14,4 % | Sharpe | -1,89 |
+| Perf. annualisée | -26,5 % | Volatilité ann. | 11,0 % |
+| Drawdown max | -14,4 % | Sharpe | -1,88 |
 | Exposition | 52 % | Liquidités | 4 206,50 € |
 | Trades clôturés | 142 (34 % gagnants) | Frais cumulés | 469,52 € |
-| EUR/USD | 1,0739 | P&L réalisé | -1 455,18 € |
+| EUR/USD | 1,0725 | P&L réalisé | -1 455,18 € |
 
 ## Positions
 
 | Actif | Qté | Cours | Valeur | P&L | Poids |
 |---|---|---|---|---|---|
-| **META** Meta | 3,584 | 703,80 $ | 2 348,60 € | +9,2 % | 27 % |
-| **AMZN** Amazon | 9,044 | 259,43 $ | 2 184,85 € | -0,2 % | 25 % |
+| **META** Meta | 3,584 | 703,80 $ | 2 351,67 € | +9,4 % | 27 % |
+| **AMZN** Amazon | 9,044 | 259,43 $ | 2 187,70 € | -0,0 % | 25 % |
 
 ## Signaux (classement momentum)
 
 | # | Actif | Momentum | Tendance | Cible |
 |---|---|---|---|---|
-| 1 | **META** Meta | +13,8 % | ▲ | 25 % |
+| 1 | **META** Meta | +9,9 % | ▲ | 25 % |
 | 2 | **USO** Pétrole WTI | +6,3 % | ▽ | — |
 | 3 | **AMZN** Amazon | +5,9 % | ▲ | 25 % |
 | 4 | **AAPL** Apple | +3,8 % | ▽ | — |
@@ -55,12 +55,12 @@
 
 ## Journal
 
+- `18/12 10:42` — Portefeuille déjà aligné — aucun ordre
 - `17/12 23:50` — 1 ordre exécuté
 - `17/12 14:14` — Portefeuille déjà aligné — aucun ordre
 - `17/12 01:10` — Portefeuille déjà aligné — aucun ordre
 - `16/12 18:59` — Portefeuille déjà aligné — aucun ordre
 - `16/12 07:36` — Portefeuille déjà aligné — aucun ordre
-- `15/12 13:43` — 1 ordre exécuté
 
 ---
 _Stratégie : momentum 3 & 6 mois, filtre MM100, Top 5 pondéré inverse-volatilité (max 25 %/ligne), bande 4 %, frais 0,10 %/ordre (min 1 €), arbitrage au plus toutes les 6 h. Passage horaire via GitHub Actions._
