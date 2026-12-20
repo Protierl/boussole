@@ -1,6 +1,6 @@
 # 🧭 BOUSSOLE — bot 24h/24
 
-**SIMULATION · cours réels · capital fictif** — mis à jour le 19/12/2026 à 22:24 (Paris) · sources : directes
+**SIMULATION · cours réels · capital fictif** — mis à jour le 20/12/2026 à 02:01 (Paris) · sources : directes
 
 ## 🔴 8 847,62 €
 
@@ -11,7 +11,7 @@
 | Indicateur | Valeur | Indicateur | Valeur |
 |---|---|---|---|
 | Perf. annualisée | -24,3 % | Volatilité ann. | 11,1 % |
-| Drawdown max | -14,4 % | Sharpe | -1,69 |
+| Drawdown max | -14,4 % | Sharpe | -1,68 |
 | Exposition | 71 % | Liquidités | 2 544,40 € |
 | Trades clôturés | 143 (34 % gagnants) | Frais cumulés | 472,73 € |
 | EUR/USD | 1,0669 | P&L réalisé | -1 400,18 € |
