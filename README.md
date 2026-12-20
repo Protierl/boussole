@@ -1,6 +1,6 @@
 # 🧭 BOUSSOLE — bot 24h/24
 
-**SIMULATION · cours réels · capital fictif** — mis à jour le 20/12/2026 à 14:25 (Paris) · sources : directes
+**SIMULATION · cours réels · capital fictif** — mis à jour le 20/12/2026 à 19:29 (Paris) · sources : directes
 
 ## 🔴 8 847,62 €
 
