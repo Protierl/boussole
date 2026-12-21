@@ -1,28 +1,28 @@
 # 🧭 BOUSSOLE — bot 24h/24
 
-**SIMULATION · cours réels · capital fictif** — mis à jour le 20/12/2026 à 23:28 (Paris) · sources : directes
+**SIMULATION · cours réels · capital fictif** — mis à jour le 21/12/2026 à 03:12 (Paris) · sources : directes
 
-## 🔴 8 842,31 €
+## 🔴 8 835,83 €
 
-**-1 157,69 € (-11,6 %)** · jour -0,1 % depuis le 12/07/2026
+**-1 164,17 € (-11,6 %)** · jour -0,1 % depuis le 12/07/2026
 
 ![Courbe de performance](courbe.png)
 
 | Indicateur | Valeur | Indicateur | Valeur |
 |---|---|---|---|
-| Perf. annualisée | -24,3 % | Volatilité ann. | 11,1 % |
-| Drawdown max | -14,4 % | Sharpe | -1,69 |
+| Perf. annualisée | -24,4 % | Volatilité ann. | 11,0 % |
+| Drawdown max | -14,4 % | Sharpe | -1,70 |
 | Exposition | 71 % | Liquidités | 2 544,40 € |
 | Trades clôturés | 143 (34 % gagnants) | Frais cumulés | 472,73 € |
-| EUR/USD | 1,0678 | P&L réalisé | -1 400,18 € |
+| EUR/USD | 1,0689 | P&L réalisé | -1 400,18 € |
 
 ## Positions
 
 | Actif | Qté | Cours | Valeur | P&L | Poids |
 |---|---|---|---|---|---|
-| **AMZN** Amazon | 9,044 | 264,38 $ | 2 239,26 € | +2,3 % | 25 % |
-| **AAPL** Apple | 7,019 | 337,76 $ | 2 220,23 € | +0,3 % | 25 % |
-| **META** Meta | 2,755 | 712,46 $ | 1 838,43 € | +11,2 % | 21 % |
+| **AMZN** Amazon | 9,044 | 264,38 $ | 2 236,95 € | +2,2 % | 25 % |
+| **AAPL** Apple | 7,019 | 337,76 $ | 2 217,95 € | +0,2 % | 25 % |
+| **META** Meta | 2,755 | 712,46 $ | 1 836,53 € | +11,1 % | 21 % |
 
 ## Signaux (classement momentum)
 
