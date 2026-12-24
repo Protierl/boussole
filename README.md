@@ -1,34 +1,34 @@
 # 🧭 BOUSSOLE — bot 24h/24
 
-**SIMULATION · cours réels · capital fictif** — mis à jour le 24/12/2026 à 04:20 (Paris) · sources : directes
+**SIMULATION · cours réels · capital fictif** — mis à jour le 24/12/2026 à 12:34 (Paris) · sources : directes
 
-## 🔴 8 986,04 €
+## 🔴 8 987,85 €
 
-**-1 013,96 € (-10,1 %)** · jour +0,2 % depuis le 12/07/2026
+**-1 012,15 € (-10,1 %)** · jour +0,2 % depuis le 12/07/2026
 
 ![Courbe de performance](courbe.png)
 
 | Indicateur | Valeur | Indicateur | Valeur |
 |---|---|---|---|
-| Perf. annualisée | -21,1 % | Volatilité ann. | 11,0 % |
+| Perf. annualisée | -21,0 % | Volatilité ann. | 11,0 % |
 | Drawdown max | -14,4 % | Sharpe | -1,43 |
 | Exposition | 72 % | Liquidités | 2 544,40 € |
 | Trades clôturés | 143 (34 % gagnants) | Frais cumulés | 472,73 € |
-| EUR/USD | 1,0691 | P&L réalisé | -1 400,18 € |
+| EUR/USD | 1,0688 | P&L réalisé | -1 400,18 € |
 
 ## Positions
 
 | Actif | Qté | Cours | Valeur | P&L | Poids |
 |---|---|---|---|---|---|
-| **AMZN** Amazon | 9,044 | 273,24 $ | 2 311,49 € | +5,6 % | 26 % |
-| **AAPL** Apple | 7,019 | 342,43 $ | 2 248,19 € | +1,5 % | 25 % |
-| **META** Meta | 2,755 | 730,22 $ | 1 881,96 € | +13,9 % | 21 % |
+| **AMZN** Amazon | 9,044 | 273,24 $ | 2 312,13 € | +5,7 % | 26 % |
+| **AAPL** Apple | 7,019 | 342,43 $ | 2 248,82 € | +1,6 % | 25 % |
+| **META** Meta | 2,755 | 730,22 $ | 1 882,49 € | +13,9 % | 21 % |
 
 ## Signaux (classement momentum)
 
 | # | Actif | Momentum | Tendance | Cible |
 |---|---|---|---|---|
-| 1 | **META** Meta | +14,2 % | ▲ | 23 % |
+| 1 | **META** Meta | +14,9 % | ▲ | 23 % |
 | 2 | **AMZN** Amazon | +13,4 % | ▲ | 25 % |
 | 3 | **USO** Pétrole WTI | +11,5 % | ▽ | — |
 | 4 | **AAPL** Apple | +10,5 % | ▲ | 25 % |
@@ -56,12 +56,12 @@
 
 ## Journal
 
+- `24/12 12:33` — Portefeuille déjà aligné — aucun ordre
 - `24/12 04:20` — Portefeuille déjà aligné — aucun ordre
 - `23/12 18:23` — Portefeuille déjà aligné — aucun ordre
 - `23/12 11:12` — Portefeuille déjà aligné — aucun ordre
 - `23/12 03:27` — Portefeuille déjà aligné — aucun ordre
 - `22/12 17:51` — Portefeuille déjà aligné — aucun ordre
-- `22/12 09:59` — Portefeuille déjà aligné — aucun ordre
 
 ---
 _Stratégie : momentum 3 & 6 mois, filtre MM100, Top 5 pondéré inverse-volatilité (max 25 %/ligne), bande 4 %, frais 0,10 %/ordre (min 1 €), arbitrage au plus toutes les 6 h. Passage horaire via GitHub Actions._
