@@ -1,28 +1,28 @@
 # 🧭 BOUSSOLE — bot 24h/24
 
-**SIMULATION · cours réels · capital fictif** — mis à jour le 25/12/2026 à 07:11 (Paris) · sources : directes
+**SIMULATION · cours réels · capital fictif** — mis à jour le 25/12/2026 à 14:55 (Paris) · sources : directes
 
-## 🔴 9 020,59 €
+## 🔴 9 017,57 €
 
-**-979,41 € (-9,8 %)** · jour -0,0 % depuis le 12/07/2026
+**-982,43 € (-9,8 %)** · jour -0,0 % depuis le 12/07/2026
 
 ![Courbe de performance](courbe.png)
 
 | Indicateur | Valeur | Indicateur | Valeur |
 |---|---|---|---|
 | Perf. annualisée | -20,3 % | Volatilité ann. | 11,0 % |
-| Drawdown max | -14,4 % | Sharpe | -1,37 |
+| Drawdown max | -14,4 % | Sharpe | -1,38 |
 | Exposition | 72 % | Liquidités | 2 544,40 € |
 | Trades clôturés | 143 (34 % gagnants) | Frais cumulés | 472,73 € |
-| EUR/USD | 1,0711 | P&L réalisé | -1 400,18 € |
+| EUR/USD | 1,0716 | P&L réalisé | -1 400,18 € |
 
 ## Positions
 
 | Actif | Qté | Cours | Valeur | P&L | Poids |
 |---|---|---|---|---|---|
-| **AMZN** Amazon | 9,044 | 274,21 $ | 2 315,36 € | +5,8 % | 26 % |
-| **AAPL** Apple | 7,019 | 345,67 $ | 2 265,23 € | +2,3 % | 25 % |
-| **META** Meta | 2,755 | 736,89 $ | 1 895,61 € | +14,7 % | 21 % |
+| **AMZN** Amazon | 9,044 | 274,21 $ | 2 314,28 € | +5,7 % | 26 % |
+| **AAPL** Apple | 7,019 | 345,67 $ | 2 264,17 € | +2,3 % | 25 % |
+| **META** Meta | 2,755 | 736,89 $ | 1 894,72 € | +14,6 % | 21 % |
 
 ## Signaux (classement momentum)
 
@@ -56,12 +56,12 @@
 
 ## Journal
 
+- `25/12 14:55` — Portefeuille déjà aligné — aucun ordre
 - `25/12 07:11` — Portefeuille déjà aligné — aucun ordre
 - `24/12 19:49` — Portefeuille déjà aligné — aucun ordre
 - `24/12 12:33` — Portefeuille déjà aligné — aucun ordre
 - `24/12 04:20` — Portefeuille déjà aligné — aucun ordre
 - `23/12 18:23` — Portefeuille déjà aligné — aucun ordre
-- `23/12 11:12` — Portefeuille déjà aligné — aucun ordre
 
 ---
 _Stratégie : momentum 3 & 6 mois, filtre MM100, Top 5 pondéré inverse-volatilité (max 25 %/ligne), bande 4 %, frais 0,10 %/ordre (min 1 €), arbitrage au plus toutes les 6 h. Passage horaire via GitHub Actions._
