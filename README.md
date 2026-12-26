@@ -1,6 +1,6 @@
 # 🧭 BOUSSOLE — bot 24h/24
 
-**SIMULATION · cours réels · capital fictif** — mis à jour le 26/12/2026 à 19:10 (Paris) · sources : directes
+**SIMULATION · cours réels · capital fictif** — mis à jour le 26/12/2026 à 22:55 (Paris) · sources : directes
 
 ## 🔴 9 024,82 €
 
@@ -10,7 +10,7 @@
 
 | Indicateur | Valeur | Indicateur | Valeur |
 |---|---|---|---|
-| Perf. annualisée | -20,1 % | Volatilité ann. | 11,0 % |
+| Perf. annualisée | -20,0 % | Volatilité ann. | 11,0 % |
 | Drawdown max | -14,4 % | Sharpe | -1,36 |
 | Exposition | 72 % | Liquidités | 2 544,40 € |
 | Trades clôturés | 143 (34 % gagnants) | Frais cumulés | 472,73 € |
@@ -56,12 +56,12 @@
 
 ## Journal
 
+- `26/12 22:55` — Portefeuille déjà aligné — aucun ordre
 - `26/12 14:14` — Portefeuille déjà aligné — aucun ordre
 - `26/12 01:05` — Portefeuille déjà aligné — aucun ordre
 - `25/12 14:55` — Portefeuille déjà aligné — aucun ordre
 - `25/12 07:11` — Portefeuille déjà aligné — aucun ordre
 - `24/12 19:49` — Portefeuille déjà aligné — aucun ordre
-- `24/12 12:33` — Portefeuille déjà aligné — aucun ordre
 
 ---
 _Stratégie : momentum 3 & 6 mois, filtre MM100, Top 5 pondéré inverse-volatilité (max 25 %/ligne), bande 4 %, frais 0,10 %/ordre (min 1 €), arbitrage au plus toutes les 6 h. Passage horaire via GitHub Actions._
