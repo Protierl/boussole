@@ -1,28 +1,28 @@
 # 🧭 BOUSSOLE — bot 24h/24
 
-**SIMULATION · cours réels · capital fictif** — mis à jour le 28/12/2026 à 02:13 (Paris) · sources : directes
+**SIMULATION · cours réels · capital fictif** — mis à jour le 28/12/2026 à 09:17 (Paris) · sources : directes
 
-## 🔴 9 026,04 €
+## 🔴 9 036,96 €
 
-**-973,96 € (-9,7 %)** · jour -0,0 % depuis le 12/07/2026
+**-963,04 € (-9,6 %)** · jour +0,1 % depuis le 12/07/2026
 
 ![Courbe de performance](courbe.png)
 
 | Indicateur | Valeur | Indicateur | Valeur |
 |---|---|---|---|
-| Perf. annualisée | -19,9 % | Volatilité ann. | 10,9 % |
-| Drawdown max | -14,4 % | Sharpe | -1,35 |
+| Perf. annualisée | -19,7 % | Volatilité ann. | 10,9 % |
+| Drawdown max | -14,4 % | Sharpe | -1,33 |
 | Exposition | 72 % | Liquidités | 2 544,40 € |
 | Trades clôturés | 143 (34 % gagnants) | Frais cumulés | 472,73 € |
-| EUR/USD | 1,0702 | P&L réalisé | -1 400,18 € |
+| EUR/USD | 1,0684 | P&L réalisé | -1 400,18 € |
 
 ## Positions
 
 | Actif | Qté | Cours | Valeur | P&L | Poids |
 |---|---|---|---|---|---|
-| **AMZN** Amazon | 9,044 | 274,21 $ | 2 317,31 € | +5,9 % | 26 % |
-| **AAPL** Apple | 7,019 | 345,67 $ | 2 267,13 € | +2,4 % | 25 % |
-| **META** Meta | 2,755 | 736,89 $ | 1 897,20 € | +14,8 % | 21 % |
+| **AMZN** Amazon | 9,044 | 274,21 $ | 2 321,21 € | +6,1 % | 26 % |
+| **AAPL** Apple | 7,019 | 345,67 $ | 2 270,95 € | +2,6 % | 25 % |
+| **META** Meta | 2,755 | 736,89 $ | 1 900,40 € | +15,0 % | 21 % |
 
 ## Signaux (classement momentum)
 
@@ -56,12 +56,12 @@
 
 ## Journal
 
+- `28/12 09:17` — Portefeuille déjà aligné — aucun ordre
 - `28/12 02:13` — Portefeuille déjà aligné — aucun ordre
 - `27/12 17:16` — Portefeuille déjà aligné — aucun ordre
 - `27/12 09:54` — Portefeuille déjà aligné — aucun ordre
 - `26/12 22:55` — Portefeuille déjà aligné — aucun ordre
 - `26/12 14:14` — Portefeuille déjà aligné — aucun ordre
-- `26/12 01:05` — Portefeuille déjà aligné — aucun ordre
 
 ---
 _Stratégie : momentum 3 & 6 mois, filtre MM100, Top 5 pondéré inverse-volatilité (max 25 %/ligne), bande 4 %, frais 0,10 %/ordre (min 1 €), arbitrage au plus toutes les 6 h. Passage horaire via GitHub Actions._
