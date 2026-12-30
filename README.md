@@ -1,10 +1,10 @@
 # 🧭 BOUSSOLE — bot 24h/24
 
-**SIMULATION · cours réels · capital fictif** — mis à jour le 30/12/2026 à 01:44 (Paris) · sources : directes
+**SIMULATION · cours réels · capital fictif** — mis à jour le 30/12/2026 à 08:58 (Paris) · sources : directes
 
-## 🔴 9 013,45 €
+## 🔴 9 014,66 €
 
-**-986,55 € (-9,9 %)** · jour +0,1 % depuis le 12/07/2026
+**-985,34 € (-9,9 %)** · jour +0,1 % depuis le 12/07/2026
 
 ![Courbe de performance](courbe.png)
 
@@ -14,15 +14,15 @@
 | Drawdown max | -14,4 % | Sharpe | -1,36 |
 | Exposition | 72 % | Liquidités | 2 544,40 € |
 | Trades clôturés | 143 (34 % gagnants) | Frais cumulés | 472,73 € |
-| EUR/USD | 1,0632 | P&L réalisé | -1 400,18 € |
+| EUR/USD | 1,0630 | P&L réalisé | -1 400,18 € |
 
 ## Positions
 
 | Actif | Qté | Cours | Valeur | P&L | Poids |
 |---|---|---|---|---|---|
-| **AMZN** Amazon | 9,044 | 273,99 $ | 2 330,69 € | +6,5 % | 26 % |
-| **AAPL** Apple | 7,019 | 343,40 $ | 2 267,07 € | +2,4 % | 25 % |
-| **META** Meta | 2,755 | 722,07 $ | 1 871,28 € | +13,2 % | 21 % |
+| **AMZN** Amazon | 9,044 | 273,99 $ | 2 331,13 € | +6,5 % | 26 % |
+| **AAPL** Apple | 7,019 | 343,40 $ | 2 267,50 € | +2,4 % | 25 % |
+| **META** Meta | 2,755 | 722,07 $ | 1 871,64 € | +13,2 % | 21 % |
 
 ## Signaux (classement momentum)
 
@@ -56,12 +56,12 @@
 
 ## Journal
 
+- `30/12 08:57` — Portefeuille déjà aligné — aucun ordre
 - `29/12 19:53` — Portefeuille déjà aligné — aucun ordre
 - `29/12 12:08` — Portefeuille déjà aligné — aucun ordre
 - `29/12 03:30` — Cours trop incertains : arbitrage reporté
 - `28/12 20:14` — Portefeuille déjà aligné — aucun ordre
 - `28/12 09:17` — Portefeuille déjà aligné — aucun ordre
-- `28/12 02:13` — Portefeuille déjà aligné — aucun ordre
 
 ---
 _Stratégie : momentum 3 & 6 mois, filtre MM100, Top 5 pondéré inverse-volatilité (max 25 %/ligne), bande 4 %, frais 0,10 %/ordre (min 1 €), arbitrage au plus toutes les 6 h. Passage horaire via GitHub Actions._
