@@ -1,41 +1,41 @@
 # 🧭 BOUSSOLE — bot 24h/24
 
-**SIMULATION · cours réels · capital fictif** — mis à jour le 30/12/2026 à 17:11 (Paris) · sources : directes
+**SIMULATION · cours réels · capital fictif** — mis à jour le 30/12/2026 à 23:09 (Paris) · sources : directes
 
-## 🔴 8 962,24 €
+## 🔴 8 946,90 €
 
-**-1 037,76 € (-10,4 %)** · jour -0,5 % depuis le 12/07/2026
+**-1 053,10 € (-10,5 %)** · jour -0,6 % depuis le 12/07/2026
 
 ![Courbe de performance](courbe.png)
 
 | Indicateur | Valeur | Indicateur | Valeur |
 |---|---|---|---|
-| Perf. annualisée | -20,8 % | Volatilité ann. | 10,9 % |
-| Drawdown max | -14,4 % | Sharpe | -1,44 |
+| Perf. annualisée | -21,1 % | Volatilité ann. | 10,9 % |
+| Drawdown max | -14,4 % | Sharpe | -1,46 |
 | Exposition | 72 % | Liquidités | 2 544,40 € |
 | Trades clôturés | 143 (34 % gagnants) | Frais cumulés | 472,73 € |
-| EUR/USD | 1,0612 | P&L réalisé | -1 400,18 € |
+| EUR/USD | 1,0602 | P&L réalisé | -1 400,18 € |
 
 ## Positions
 
 | Actif | Qté | Cours | Valeur | P&L | Poids |
 |---|---|---|---|---|---|
-| **AMZN** Amazon | 9,044 | 273,47 $ | 2 330,65 € | +6,5 % | 26 % |
-| **AAPL** Apple | 7,019 | 339,96 $ | 2 248,62 € | +1,6 % | 25 % |
-| **META** Meta | 2,755 | 708,11 $ | 1 838,56 € | +11,2 % | 21 % |
+| **AMZN** Amazon | 9,044 | 271,84 $ | 2 318,95 € | +6,0 % | 26 % |
+| **AAPL** Apple | 7,019 | 339,98 $ | 2 250,84 € | +1,7 % | 25 % |
+| **META** Meta | 2,755 | 705,19 $ | 1 832,71 € | +10,9 % | 20 % |
 
 ## Signaux (classement momentum)
 
 | # | Actif | Momentum | Tendance | Cible |
 |---|---|---|---|---|
-| 1 | **AMZN** Amazon | +11,5 % | ▲ | 25 % |
+| 1 | **AMZN** Amazon | +10,8 % | ▲ | 25 % |
 | 2 | **AAPL** Apple | +8,8 % | ▲ | 25 % |
-| 3 | **USO** Pétrole WTI | +7,5 % | ▽ | — |
-| 4 | **META** Meta | +6,6 % | ▲ | 21 % |
-| 5 | **MSFT** Microsoft | +5,6 % | ▽ | — |
-| 6 | **TLT** Obligations US 20 ans | -2,6 % | ▽ | — |
-| 7 | **SPY** S&P 500 | -2,9 % | ▽ | — |
-| 8 | **DBC** Panier mat. prem. | -5,5 % | ▽ | — |
+| 3 | **USO** Pétrole WTI | +7,8 % | ▽ | — |
+| 4 | **META** Meta | +6,1 % | ▲ | 21 % |
+| 5 | **MSFT** Microsoft | +5,2 % | ▽ | — |
+| 6 | **TLT** Obligations US 20 ans | -2,8 % | ▽ | — |
+| 7 | **SPY** S&P 500 | -3,2 % | ▽ | — |
+| 8 | **DBC** Panier mat. prem. | -5,4 % | ▽ | — |
 
 ## Derniers ordres
 
